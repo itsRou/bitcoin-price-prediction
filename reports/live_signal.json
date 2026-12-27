@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-26T05:50:11.309450+00:00",
-  "as_of_date": "2026-12-24",
-  "current_price": 49187.49609375,
-  "predicted_log_return": -0.002531980796463232,
-  "predicted_next_price": 49063.11183394465,
-  "dead_zone_threshold": 0.011833126638960877,
+  "generated_at": "2026-12-27T05:41:30.742854+00:00",
+  "as_of_date": "2026-12-25",
+  "current_price": 49856.12890625,
+  "predicted_log_return": 0.005254726064785979,
+  "predicted_next_price": 50118.798730883784,
+  "dead_zone_threshold": 0.011843212577766526,
   "signal": "HOLD",
   "model": "ridge",
   "model_description": "Linear regression with L2 regularization over the full engineered feature set.",
   "selection_reason": "Lowest mean absolute error among the 8 curated models over the preceding 20 out-of-fold predictions on real BTC/USDT data.",
   "recent_stats": {
-    "rmse": 0.0766292294277523,
-    "mae": 0.04585580838756274,
-    "r2": -8.855272864954003,
-    "directional_accuracy": 0.5132530120481927,
+    "rmse": 0.07670982950440812,
+    "mae": 0.045382042784481706,
+    "r2": -8.877813964267556,
+    "directional_accuracy": 0.5048192771084338,
     "n_predictions": 830
   },
   "leaderboard": {
     "buy_and_hold": {
-      "rmse": 0.024411705557805398,
-      "mae": 0.016806488080805572,
-      "r2": -0.00017497161441459852,
-      "directional_accuracy": 0.4963855421686747,
+      "rmse": 0.024409027067250334,
+      "mae": 0.0168021833065864,
+      "r2": -0.0001375786307393767,
+      "directional_accuracy": 0.4975903614457831,
       "n_predictions": 830
     },
     "naive_zero": {
-      "rmse": 0.02441058769932886,
-      "mae": 0.01680536719171204,
-      "r2": -8.33738791821137e-05,
+      "rmse": 0.024408059031806425,
+      "mae": 0.01680130338134829,
+      "r2": -5.825146837645789e-05,
       "directional_accuracy": 0.0,
       "n_predictions": 830
     },
     "auto_arima": {
-      "rmse": 0.02452691953483469,
-      "mae": 0.016921427629974947,
-      "r2": -0.009638142191002341,
-      "directional_accuracy": 0.3373493975903614,
+      "rmse": 0.024500604820724123,
+      "mae": 0.01693852085716678,
+      "r2": -0.007656286086064057,
+      "directional_accuracy": 0.25421686746987954,
       "n_predictions": 830
     },
     "ridge": {
-      "rmse": 0.0766292294277523,
-      "mae": 0.04585580838756274,
-      "r2": -8.855272864954003,
-      "directional_accuracy": 0.5132530120481927,
-      "n_predictions": 830
-    },
-    "random_forest": {
-      "rmse": 0.028159982655220954,
-      "mae": 0.020277961887325648,
-      "r2": -0.3308971724095138,
-      "directional_accuracy": 0.4987951807228916,
-      "n_predictions": 830
-    },
-    "xgboost": {
-      "rmse": 0.025942422307583795,
-      "mae": 0.01823502525742853,
-      "r2": -0.129537843747491,
+      "rmse": 0.07670982950440812,
+      "mae": 0.045382042784481706,
+      "r2": -8.877813964267556,
       "directional_accuracy": 0.5048192771084338,
       "n_predictions": 830
     },
+    "random_forest": {
+      "rmse": 0.02830787833683897,
+      "mae": 0.02048412137618267,
+      "r2": -0.3451584631702389,
+      "directional_accuracy": 0.4939759036144578,
+      "n_predictions": 830
+    },
+    "xgboost": {
+      "rmse": 0.02550177498464547,
+      "mae": 0.018058387957413005,
+      "r2": -0.09169073972015895,
+      "directional_accuracy": 0.5072289156626506,
+      "n_predictions": 830
+    },
     "lstm": {
-      "rmse": 0.12929465986406338,
-      "mae": 0.08538680535687587,
-      "r2": -27.056979343575495,
-      "directional_accuracy": 0.4843373493975904,
+      "rmse": 0.12834254808164058,
+      "mae": 0.08491828134337753,
+      "r2": -26.650317491423824,
+      "directional_accuracy": 0.4855421686746988,
       "n_predictions": 830
     },
     "transformer": {
-      "rmse": 0.3570341357430384,
-      "mae": 0.12469161029324992,
-      "r2": -212.94355978301078,
-      "directional_accuracy": 0.5072289156626506,
+      "rmse": 0.03641637991207524,
+      "mae": 0.026211195913992187,
+      "r2": -1.2261393676027903,
+      "directional_accuracy": 0.4963855421686747,
       "n_predictions": 830
     }
   },
